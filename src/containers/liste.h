@@ -37,7 +37,7 @@ typedef struct generic_liste_t {
     for (generic_elem_liste_t *_p = _head; _p != NULL; _p = _p->suiv)
 
 #define gl_for_each_rev(_p, _head)                                            \
-    for (generic_elem_liste_t *_p = _head; _p != NULL; _p = _p->prev)
+    for (generic_elem_liste_t *_p = _head; _p != NULL; _p = _p->prec)
 
 #define gl_for_each_until(_p, _head, _stop)                                   \
     for (generic_elem_liste_t *_p = _head; _p != NULL && _p != _stop;\
